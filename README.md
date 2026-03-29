@@ -53,7 +53,7 @@ The application pulls from three primary data arrays:
 
        BREAKING NEWS: Susanta dancing during freshers under pressure
 
-      ![fake_news](https://github.com/user-attachments/assets/0d620a95-1338-4877-a066-208c3173b902)
+ ![fake_news](https://github.com/user-attachments/assets/0d620a95-1338-4877-a066-208c3173b902)
 
 ## 📄 License
 
